@@ -1,0 +1,1 @@
+# Lưu ý, bài này tôi không sử dụng AI vì tôi đã hiểu bản chất và tự làm được
